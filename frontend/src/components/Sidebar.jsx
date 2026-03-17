@@ -21,7 +21,7 @@ export default function Sidebar() {
                 {/* Top Section */}
                 <div className="flex items-center justify-between p-4">
                     <span className={`text-lg font-bold ${!isOpen && "hidden"}`}>
-                        MyApp
+                        7ckingMad
                     </span>
                     <button onClick={() => setIsOpen(!isOpen)}>
                         {isOpen ? <X size={24} /> : <Menu size={24} />}

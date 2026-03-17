@@ -2,9 +2,9 @@ import React from 'react'
 
 const Navbar = () => {
     return (
-        <div className="flex max-w-screen bg-slate-800">
+        <nav className="flex min-w-screen bg-emerald-300 ">
 
-        </div>
+        </nav>
     )
 }
 
